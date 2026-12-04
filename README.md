@@ -1,6 +1,6 @@
 # LUMEN DRIFT — Survey of the Cinder Belt
 
-[![make.fun competition](https://make.fun/badge/best-space-exploration-game-20261204-1200/musemosmouses/lumen-drift-space/competition.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 [![make.fun rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/musemosmouses/lumen-drift-space/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
 [![make.fun reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/musemosmouses/lumen-drift-space/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
 
